@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+  }
+
+
+  .form {
+    border: none;
+    padding: 20px;
+  }
+  
+  .form input,
+  .form textarea {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    outline: none;
+  }
+  
+  .form input:focus,
+  .form textarea:focus {
+    border-bottom: 2px solid #000;
+    box-shadow: none;
+  }
+  
+.btn{
+  margin-left: 260px;
+   padding: 10px 26px 10px 26px; 
+   border-radius: 20px;
+}
+
+.back{
+  margin:0;
+   padding: 10px 26px 10px 26px; 
+   border-radius: 20px;
+}
+
+
+
+@media (max-width: 375px) {
+  body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .containers{
+    width: 100%;
+    height: 100%;
+    background-image: url('D:/fyp/src/images/contact1.jpg');
+    background-size: cover;
+    background-position: center;
+  }
+  .col-md-5 {
+    width: 0;
+  }
+
+  .form {
+    border: none;
+    padding: 20px;
+  }
+  
+  .form input,
+  .form textarea {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    outline: none;
+  }
+  
+  .form input:focus,
+  .form textarea:focus {
+    border-bottom: 2px solid #000;
+    box-shadow: none;
+  }
+
+  .btn{
+    margin-left: 160px;
+     padding: 10px 26px 10px 26px; 
+     border-radius: 20px;
+  }
+  
+  .back{
+    margin:0;
+     padding: 10px 26px 10px 26px; 
+     border-radius: 20px;
+  }
+  
+  
+}   

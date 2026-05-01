@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+}
+
+.brown-bg {
+    background-color: rgb(192, 87, 87);
+}
+
+.container1 {
+    position: relative;
+    padding: 10px 60px 310px 20px;
+    color: #000000;
+}
+
+
+.container1:hover {
+    background-color: #102C35;
+    color: #f8f5f5;
+}
+
+.image-container {
+    position: relative;
+    margin-top: 10px;
+    width: 40%;
+    float: left;
+}
+
+
+
+.data-container {
+    width: 60%;
+    float: left;
+    padding-left: 20px;
+}
+
+.navbar-brand {
+    font-size: 34px;
+}
+
+.container1 {
+    box-shadow: 0px 8px 8px 0px rgba(0, 0, 0, 0.5);
+    margin-top: 10px;
+}
+
+.container1:hover {
+    box-shadow: 0px 8px 26px 0px rgba(0, 0, 0, 0.9);
+}
+
+.website {
+    font-family: showcard gothic;
+    text-decoration: none;
+    font-size: 20px;
+    background-color: #9c6734;
+    color: #f8f5f5;
+    float: left;
+    padding: 10px 10px 10px 10px;
+    border-radius: 3px;
+}
+
+.website:hover {
+    background-color: white;
+    color: #9c6734;
+    padding: 10px 20px 10px 20px;
+    border-radius: 3px;
+    transition: 0.4s ease;
+}
+
+.data-container .price {
+    font-size: 15px;
+}
+
+
+@media (max-width: 375px) {
+    .brown-bg {
+        background-color: rgb(192, 87, 87);
+    }
+
+    .container1 {
+        position: relative;
+        padding: 10px 30px 20px 10px;
+        contain: content;
+    }
+
+    .image-container {
+        position: relative;
+        margin-top: 3px;
+        float: left;
+        width: 40%;
+    }
+
+    .data-container {
+        width: 60%;
+        float: left;
+        padding-left: 8px;
+    }
+
+    .navbar-brand {
+        margin-top: 3px;
+        font-size: 15px;
+        white-space: nowrap;
+        /* Prevent line breaks */
+        overflow: hidden;
+        /* Hide overflowing text */
+        text-overflow: ellipsis;
+        /* Add ellipsis (...) for text that overflows */
+        word-wrap: break-word;
+        /* Break long words */
+    }
+
+    .data-container .address {
+        font-size: 10px;
+    }
+
+    .data-container .intro {
+        display: none;
+    }
+
+    .data-container .dash {
+        display: none;
+    }
+
+    .data-container .price {
+        font-size: 10px;
+    }
+
+
+    .container1 {
+        box-shadow: 0px 8px 8px 0px rgba(0, 0, 0, 0.5);
+        margin-top: 10px;
+    }
+
+    .container1:hover {
+        box-shadow: 0px 8px 26px 0px rgba(0, 0, 0, 0.9);
+    }
+
+    .website {
+        font-family: showcard gothic;
+        text-decoration: none;
+        font-size: 10px;
+        background-color: #9c6734;
+        color: #f8f5f5;
+        float: left;
+        padding: 5px 5px 5px 5px;
+        border-radius: 3px;
+    }
+
+    .website:hover {
+        background-color: white;
+        color: #9c6734;
+        padding: 5px 5px 5px 5px;
+        border-radius: 3px;
+        transition: 0.4s ease;
+    }
+
+    .me-1 {
+        font-size: smaller;
+        padding: '5px 5px 5px 5px';
+        float: right;
+    }
+
+    .whatsapp-icon {
+        font-size: smaller;
+        float: right;
+    }
+}
